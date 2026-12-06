@@ -1,0 +1,693 @@
+{
+ "versao": 1,
+ "itens": [
+  {
+   "fonte": "Gerado no código do jogo",
+   "licenca": "Própria (livre)",
+   "preco": null,
+   "status": "aprovado",
+   "craft": [],
+   "id": "casa_pequena",
+   "nome": "Casa pequena",
+   "categoria": "casa",
+   "tamanho": [
+    7,
+    6
+   ]
+  },
+  {
+   "fonte": "Gerado no código do jogo",
+   "licenca": "Própria (livre)",
+   "preco": null,
+   "status": "aprovado",
+   "craft": [],
+   "id": "casa",
+   "nome": "Casa",
+   "categoria": "casa",
+   "tamanho": [
+    10,
+    8
+   ]
+  },
+  {
+   "fonte": "Gerado no código do jogo",
+   "licenca": "Própria (livre)",
+   "preco": null,
+   "status": "aprovado",
+   "craft": [],
+   "id": "casa_grande",
+   "nome": "Casa grande",
+   "categoria": "casa",
+   "tamanho": [
+    15,
+    11
+   ]
+  },
+  {
+   "fonte": "Gerado no código do jogo",
+   "licenca": "Própria (livre)",
+   "preco": null,
+   "status": "aprovado",
+   "craft": [],
+   "id": "ruina",
+   "nome": "Ruína",
+   "categoria": "ruina",
+   "tamanho": [
+    10,
+    8
+   ]
+  },
+  {
+   "fonte": "Gerado no código do jogo",
+   "licenca": "Própria (livre)",
+   "preco": null,
+   "status": "aprovado",
+   "craft": [
+    {
+     "item": "madeira",
+     "qtd": 4
+    }
+   ],
+   "id": "cadeira",
+   "nome": "Cadeira",
+   "categoria": "decoracao",
+   "tamanho": [
+    0.8,
+    0.8
+   ],
+   "partes": [
+    {
+     "g": "c",
+     "p": [
+      0,
+      0.5,
+      0
+     ],
+     "s": [
+      0.6,
+      0.1,
+      0.6
+     ],
+     "cor": "#8a6a3f"
+    },
+    {
+     "g": "c",
+     "p": [
+      0,
+      0.95,
+      -0.25
+     ],
+     "s": [
+      0.6,
+      0.8,
+      0.1
+     ],
+     "cor": "#8a6a3f"
+    },
+    {
+     "g": "c",
+     "p": [
+      -0.25,
+      0.25,
+      -0.25
+     ],
+     "s": [
+      0.08,
+      0.5,
+      0.08
+     ],
+     "cor": "#6b4a2f"
+    },
+    {
+     "g": "c",
+     "p": [
+      0.25,
+      0.25,
+      -0.25
+     ],
+     "s": [
+      0.08,
+      0.5,
+      0.08
+     ],
+     "cor": "#6b4a2f"
+    },
+    {
+     "g": "c",
+     "p": [
+      -0.25,
+      0.25,
+      0.25
+     ],
+     "s": [
+      0.08,
+      0.5,
+      0.08
+     ],
+     "cor": "#6b4a2f"
+    },
+    {
+     "g": "c",
+     "p": [
+      0.25,
+      0.25,
+      0.25
+     ],
+     "s": [
+      0.08,
+      0.5,
+      0.08
+     ],
+     "cor": "#6b4a2f"
+    }
+   ]
+  },
+  {
+   "fonte": "Gerado no código do jogo",
+   "licenca": "Própria (livre)",
+   "preco": null,
+   "status": "aprovado",
+   "craft": [
+    {
+     "item": "madeira",
+     "qtd": 6
+    }
+   ],
+   "id": "mesa",
+   "nome": "Mesa",
+   "categoria": "decoracao",
+   "tamanho": [
+    2,
+    1.1
+   ],
+   "partes": [
+    {
+     "g": "c",
+     "p": [
+      0,
+      0.95,
+      0
+     ],
+     "s": [
+      2,
+      0.12,
+      1.1
+     ],
+     "cor": "#8a6a3f"
+    },
+    {
+     "g": "c",
+     "p": [
+      -0.85,
+      0.47,
+      -0.45
+     ],
+     "s": [
+      0.12,
+      0.94,
+      0.12
+     ],
+     "cor": "#6b4a2f"
+    },
+    {
+     "g": "c",
+     "p": [
+      0.85,
+      0.47,
+      -0.45
+     ],
+     "s": [
+      0.12,
+      0.94,
+      0.12
+     ],
+     "cor": "#6b4a2f"
+    },
+    {
+     "g": "c",
+     "p": [
+      -0.85,
+      0.47,
+      0.45
+     ],
+     "s": [
+      0.12,
+      0.94,
+      0.12
+     ],
+     "cor": "#6b4a2f"
+    },
+    {
+     "g": "c",
+     "p": [
+      0.85,
+      0.47,
+      0.45
+     ],
+     "s": [
+      0.12,
+      0.94,
+      0.12
+     ],
+     "cor": "#6b4a2f"
+    }
+   ]
+  },
+  {
+   "fonte": "Gerado no código do jogo",
+   "licenca": "Própria (livre)",
+   "preco": null,
+   "status": "aprovado",
+   "craft": [
+    {
+     "item": "madeira",
+     "qtd": 4
+    }
+   ],
+   "id": "banco",
+   "nome": "Banco",
+   "categoria": "decoracao",
+   "tamanho": [
+    1.8,
+    0.5
+   ],
+   "partes": [
+    {
+     "g": "c",
+     "p": [
+      0,
+      0.5,
+      0
+     ],
+     "s": [
+      1.8,
+      0.12,
+      0.5
+     ],
+     "cor": "#8a6a3f"
+    },
+    {
+     "g": "c",
+     "p": [
+      -0.75,
+      0.25,
+      0
+     ],
+     "s": [
+      0.12,
+      0.5,
+      0.4
+     ],
+     "cor": "#6b4a2f"
+    },
+    {
+     "g": "c",
+     "p": [
+      0.75,
+      0.25,
+      0
+     ],
+     "s": [
+      0.12,
+      0.5,
+      0.4
+     ],
+     "cor": "#6b4a2f"
+    }
+   ]
+  },
+  {
+   "fonte": "Gerado no código do jogo",
+   "licenca": "Própria (livre)",
+   "preco": null,
+   "status": "aprovado",
+   "craft": [
+    {
+     "item": "madeira",
+     "qtd": 5
+    }
+   ],
+   "id": "barril",
+   "nome": "Barril",
+   "categoria": "decoracao",
+   "tamanho": [
+    1,
+    1
+   ],
+   "partes": [
+    {
+     "g": "o",
+     "p": [
+      0,
+      0.55,
+      0
+     ],
+     "r": 0.5,
+     "h": 1.1,
+     "cor": "#7a5230"
+    },
+    {
+     "g": "o",
+     "p": [
+      0,
+      0.25,
+      0
+     ],
+     "r": 0.52,
+     "h": 0.08,
+     "cor": "#3d3d3d"
+    },
+    {
+     "g": "o",
+     "p": [
+      0,
+      0.85,
+      0
+     ],
+     "r": 0.52,
+     "h": 0.08,
+     "cor": "#3d3d3d"
+    }
+   ]
+  },
+  {
+   "fonte": "Gerado no código do jogo",
+   "licenca": "Própria (livre)",
+   "preco": null,
+   "status": "aprovado",
+   "craft": [
+    {
+     "item": "madeira",
+     "qtd": 3
+    }
+   ],
+   "id": "caixote",
+   "nome": "Caixote",
+   "categoria": "decoracao",
+   "tamanho": [
+    0.9,
+    0.9
+   ],
+   "partes": [
+    {
+     "g": "c",
+     "p": [
+      0,
+      0.45,
+      0
+     ],
+     "s": [
+      0.9,
+      0.9,
+      0.9
+     ],
+     "cor": "#8a6a3f"
+    },
+    {
+     "g": "c",
+     "p": [
+      0,
+      0.45,
+      0
+     ],
+     "s": [
+      0.94,
+      0.12,
+      0.94
+     ],
+     "cor": "#6b4a2f"
+    }
+   ]
+  },
+  {
+   "fonte": "Gerado no código do jogo",
+   "licenca": "Própria (livre)",
+   "preco": null,
+   "status": "aprovado",
+   "craft": [
+    {
+     "item": "madeira",
+     "qtd": 2
+    }
+   ],
+   "id": "cerca",
+   "nome": "Cerca",
+   "categoria": "decoracao",
+   "tamanho": [
+    2.4,
+    0.3
+   ],
+   "partes": [
+    {
+     "g": "c",
+     "p": [
+      -1.1,
+      0.55,
+      0
+     ],
+     "s": [
+      0.14,
+      1.1,
+      0.14
+     ],
+     "cor": "#6b4a2f"
+    },
+    {
+     "g": "c",
+     "p": [
+      1.1,
+      0.55,
+      0
+     ],
+     "s": [
+      0.14,
+      1.1,
+      0.14
+     ],
+     "cor": "#6b4a2f"
+    },
+    {
+     "g": "c",
+     "p": [
+      0,
+      0.85,
+      0
+     ],
+     "s": [
+      2.4,
+      0.1,
+      0.06
+     ],
+     "cor": "#8a6a3f"
+    },
+    {
+     "g": "c",
+     "p": [
+      0,
+      0.45,
+      0
+     ],
+     "s": [
+      2.4,
+      0.1,
+      0.06
+     ],
+     "cor": "#8a6a3f"
+    }
+   ]
+  },
+  {
+   "fonte": "Gerado no código do jogo",
+   "licenca": "Própria (livre)",
+   "preco": null,
+   "status": "aprovado",
+   "craft": [
+    {
+     "item": "madeira",
+     "qtd": 8
+    }
+   ],
+   "id": "poco",
+   "nome": "Poço",
+   "categoria": "decoracao",
+   "tamanho": [
+    2.2,
+    2.2
+   ],
+   "partes": [
+    {
+     "g": "o",
+     "p": [
+      0,
+      0.45,
+      0
+     ],
+     "r": 1,
+     "h": 0.9,
+     "cor": "#8a8577"
+    },
+    {
+     "g": "c",
+     "p": [
+      -0.8,
+      1.4,
+      0
+     ],
+     "s": [
+      0.12,
+      1.6,
+      0.12
+     ],
+     "cor": "#6b4a2f"
+    },
+    {
+     "g": "c",
+     "p": [
+      0.8,
+      1.4,
+      0
+     ],
+     "s": [
+      0.12,
+      1.6,
+      0.12
+     ],
+     "cor": "#6b4a2f"
+    },
+    {
+     "g": "k",
+     "p": [
+      0,
+      2.5,
+      0
+     ],
+     "r": 1.4,
+     "h": 0.8,
+     "cor": "#7a3b2e"
+    }
+   ]
+  },
+  {
+   "fonte": "Gerado no código do jogo",
+   "licenca": "Própria (livre)",
+   "preco": null,
+   "status": "aprovado",
+   "craft": [
+    {
+     "item": "madeira",
+     "qtd": 2
+    }
+   ],
+   "id": "lampiao",
+   "nome": "Lampião",
+   "categoria": "decoracao",
+   "tamanho": [
+    0.6,
+    0.6
+   ],
+   "partes": [
+    {
+     "g": "o",
+     "p": [
+      0,
+      1.2,
+      0
+     ],
+     "r": 0.07,
+     "h": 2.4,
+     "cor": "#3a3a3a"
+    },
+    {
+     "g": "c",
+     "p": [
+      0,
+      2.55,
+      0
+     ],
+     "s": [
+      0.3,
+      0.3,
+      0.3
+     ],
+     "cor": "#ffd27a"
+    }
+   ]
+  },
+  {
+   "fonte": "Gerado no código do jogo",
+   "licenca": "Própria (livre)",
+   "preco": null,
+   "status": "aprovado",
+   "craft": [
+    {
+     "item": "madeira",
+     "qtd": 3
+    }
+   ],
+   "id": "fogueira",
+   "nome": "Fogueira",
+   "categoria": "decoracao",
+   "tamanho": [
+    1.4,
+    1.4
+   ],
+   "partes": [
+    {
+     "g": "o",
+     "p": [
+      0,
+      0.12,
+      0
+     ],
+     "r": 0.6,
+     "h": 0.24,
+     "cor": "#555555"
+    },
+    {
+     "g": "k",
+     "p": [
+      0,
+      0.5,
+      0
+     ],
+     "r": 0.35,
+     "h": 0.8,
+     "cor": "#ff9f1c"
+    }
+   ]
+  },
+  {
+   "fonte": "Cortar árvores com o machado",
+   "licenca": "Própria (livre)",
+   "preco": null,
+   "status": "aprovado",
+   "craft": [],
+   "id": "madeira",
+   "nome": "Madeira",
+   "categoria": "recurso",
+   "tamanho": [
+    1,
+    1
+   ]
+  },
+  {
+   "fonte": "Gerado no código do jogo",
+   "licenca": "Própria (livre)",
+   "preco": null,
+   "status": "aprovado",
+   "craft": [
+    {
+     "item": "madeira",
+     "qtd": 3
+    }
+   ],
+   "id": "machado",
+   "nome": "Machado",
+   "categoria": "ferramenta",
+   "tamanho": [
+    1,
+    1
+   ]
+  }
+ ]
+}

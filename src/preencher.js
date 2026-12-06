@@ -84,8 +84,10 @@ export function aplicarEdicoes(base, ed) {
   const extra = criarGrade()
   const casas = base.casas.filter((c) => !removidos.has(c.key))
   const plantas = base.plantas.filter((p) => !removidos.has(p.key))
+  const objetos = [] // itens do catálogo (cadeira, barril...) colocados pelo admin/Construtor
   for (const e of ed.adicionados) {
     const key = 'e' + e.id, seed = 1e6 + e.id
+    if (e.tipo === 'objeto') { objetos.push(e); extra.circulo(e.x, e.z, Math.max(0.3, Math.min(e.w || 1, e.d || 1) / 2), key); continue }
     if (e.tipo === 'arvore') { const p = { x: e.x, z: e.z, t: 'arvore', s: e.s || 6, key, seed }; plantas.push(p); extra.circulo(p.x, p.z, raioTronco(p), key) }
     else { const c = { x: e.x, z: e.z, w: e.w, d: e.d, rot: e.rot, tipo: e.tipo, forma: e.tipo, key, seed }; casas.push(c); extra.caixa(c.x, c.z, c.w, c.d, c.rot, key) }
   }
@@ -93,5 +95,5 @@ export function aplicarEdicoes(base, ed) {
     resolver(p, raio) { base.colisao.resolver(p, raio, removidos); extra.resolver(p, raio) },
     ocupado(x, z, folga) { return base.colisao.ocupado(x, z, folga, removidos) || extra.ocupado(x, z, folga) },
   }
-  return { casas, plantas, colisao }
+  return { casas, plantas, colisao, objetos }
 }

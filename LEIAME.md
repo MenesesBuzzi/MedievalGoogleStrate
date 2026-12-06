@@ -96,3 +96,15 @@ Funções de distância rápidas (grade de 25 m): `distRua(x,z)` e `distAgua(x,z
   Pra jogo online de verdade, faça o login no servidor (ex.: Supabase Auth) e salve as edições numa tabela com RLS
   (só admin escreve) — dá pra usar o guia de PostgreSQL, parte 7.
 - Teste rápido: no console do navegador, `teleporte(x, z)` leva o personagem pra qualquer ponto.
+
+## Bots, catálogo e interações (Construtor e Criador)
+Entre como admin e use o **chat 💬** (canto direito de baixo). Fale com o 🔨 Construtor ou o 🧪 Criador em português; digite `ajuda`.
+- **Catálogo** (`public/data/catalogo.json`): tudo que existe (casas, decoração, recursos, ferramentas, criaturas) com fonte, licença, receita de craft,
+  preço (`null` = ainda não vende) e status (`rascunho`/`aprovado`). Os itens que os bots criam ficam no seu navegador; use **📦 Exportar catálogo** e
+  coloque o arquivo em `public/data/`. `npm run catalogar` põe no catálogo, como rascunho, todo `.glb` das pastas `public/models/`.
+- **Exemplos**: `coloque 3 cadeiras aqui`, `construa uma casa grande em 50 20`, `corte 5 árvores`, `fabrique cadeira`, `preço cadeira 25`,
+  `aprovar cadeira`, `crie um modelo de estátua`, `crie uma criatura azul de 3 olhos chamada Bolinho`, `venha aqui`, `vai para 120 -40`.
+- **Interações** (`public/data/interacoes.json`): chegue perto de uma árvore e aperte **E** (ou o botão): com o machado ela vira **toco** e dá madeira
+  na mochila. As regras são dados (ferramenta, tempo, o que dá); o que foi cortado fica salvo no navegador.
+- **n8n**: conversa livre com IA e eventos de vendas/marketing. Veja `n8n/LEIAME-n8n.md`.
+- Só o admin comanda os bots, mas essa trava é no navegador (ver aviso de segurança acima): para jogo online, valide no servidor.

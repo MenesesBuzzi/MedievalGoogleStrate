@@ -1,0 +1,19 @@
+{
+ "versao": 1,
+ "regras": [
+  {
+   "id": "cortar_arvore",
+   "alvo": "arvore",
+   "ferramenta": "machado",
+   "verbo": "Cortar árvore",
+   "tempo": 1.2,
+   "da": {
+    "madeira": [
+     3,
+     5
+    ]
+   },
+   "deixa": "toco"
+  }
+ ]
+}

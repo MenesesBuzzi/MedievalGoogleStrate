@@ -7,7 +7,13 @@ import Joystick from './Joystick.jsx'
 import Controles from './Controles.jsx'
 import Admin from './Admin.jsx'
 import { estaLogado } from './auth.js'
-import { camera as cam } from './estado.js'
+import { camera as cam, ponte } from './estado.js'
+import ChatAdmin from './ChatAdmin.jsx'
+import HUD from './HUD.jsx'
+import Bots from './Bots.jsx'
+import Interacoes from './Interacoes.jsx'
+import { iniciarCatalogo } from './catalogo.js'
+import { carregarRegras, carregarEstado } from './interacoes.js'
 
 const VAZIO = { versao: 1, proxId: 1, removidos: [], adicionados: [] }
 
@@ -35,6 +41,11 @@ export default function App() {
   }
   useEffect(() => { if (construcao.ativo) cam.modo = 'terceira' }, [construcao.ativo])
 
+  // Os bots (Construtor/Criador) editam o mapa pelo mesmo caminho do modo construção.
+  useEffect(() => { ponte.edicoes = edicoes; ponte.onEditar = onEditar })
+  useEffect(() => { iniciarCatalogo(); carregarRegras() }, [])
+  useEffect(() => { ponte.cidade = cidade; carregarEstado(cidade) }, [cidade]) // árvores cortadas + mochila
+
   useEffect(() => {
     setMapa(null); setErro(null)
     fetch(`/data/${cidade}.json`).then((r) => { if (!r.ok) throw new Error(); return r.json() })
@@ -53,6 +64,8 @@ export default function App() {
       <Joystick />
       <Controles />
       <Admin logado={logado} setLogado={setLogado} construcao={construcao} setConstrucao={setConstrucao} edicoes={edicoes} onEditar={onEditar} cidade={cidade} />
+      <HUD />
+      {logado && <ChatAdmin />}
       <Canvas shadows gl={{ stencil: true }} camera={{ fov: 60, near: 0.1, far: 1500, position: [0, 30, 40] }}>
         <Sky sunPosition={[100, 40, 80]} turbidity={8} rayleigh={1.5} />
         <fog attach="fog" args={['#b9c7a5', 60, 420]} />
@@ -62,6 +75,8 @@ export default function App() {
         <Suspense fallback={null}>
           {mapa && <Mundo key={cidade} mapa={mapa} edicoes={edicoes} construcao={{ ...construcao, ativo: logado && construcao.ativo }} onEditar={onEditar} />}
           <Jogador />
+          <Interacoes />
+          <Bots />
         </Suspense>
       </Canvas>
     </>

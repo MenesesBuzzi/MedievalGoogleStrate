@@ -8,6 +8,7 @@
     "build": "vite build",
     "mapa": "node scripts/fetch-osm.mjs",
     "modelos": "node scripts/listar-modelos.mjs",
+    "catalogar": "node scripts/catalogar-modelos.mjs",
     "senha": "node scripts/senha.mjs"
   },
   "dependencies": {

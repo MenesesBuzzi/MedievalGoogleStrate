@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { adminConfigurado, entrar, sair } from './auth.js'
 import { TAMANHOS } from './Construcao.jsx'
+import { exportar as exportarCatalogo } from './catalogo.js'
 
 const caixa = { position: 'absolute', zIndex: 3, top: 10, right: 10, background: 'rgba(30,26,20,.85)', color: '#f0e6cc', padding: 10, borderRadius: 8, fontSize: 13, fontFamily: 'sans-serif', minWidth: 190 }
 const btn = (ativo) => ({ margin: 2, padding: '5px 8px', borderRadius: 5, border: 'none', cursor: 'pointer', background: ativo ? '#e0b04a' : '#5a5040', color: ativo ? '#222' : '#f0e6cc' })
@@ -46,6 +47,7 @@ export default function Admin({ logado, setLogado, construcao, setConstrucao, ed
       <div style={{ marginTop: 6 }}>
         {edicoes.adicionados.length} adicionados · {edicoes.removidos.length} apagados<br />
         <button style={btn()} onClick={exportar}>💾 Exportar JSON</button>
+        <button style={btn()} onClick={exportarCatalogo}>📦 Exportar catálogo</button>
         <button style={btn()} onClick={() => { if (confirm('Desfazer todas as edições deste navegador?')) onEditar(null) }}>↩ Descartar</button>
       </div>
     </div>
